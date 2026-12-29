@@ -1,0 +1,6 @@
+/horda
+*.test
+*.out
+__pycache__/
+.venv/
+.env
